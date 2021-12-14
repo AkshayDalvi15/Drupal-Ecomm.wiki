@@ -63,3 +63,11 @@
  NOTE: this is a bit finicky right now
 
    > **cat dump.sql | lando db-import**
+
+**Database backup using the Drush Command**
+
+> drush sql-dump > filename.sql.
+
+**Database restore using the Drush command**
+
+> drush sql:cli < backup.sql  or  $(drush sql-connect) < backup.sql
