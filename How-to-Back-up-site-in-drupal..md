@@ -14,23 +14,18 @@
 
 **Backup of database using lando:**
 
-> * Export to a file named `DATABASE.TIMESTAMP.gz`
+Export to a file named `DATABASE.TIMESTAMP.gz`
+   **lando db-export**
 
-> > **lando db-export**
+Export to a file called dump.sql.gz
+   **lando db-export dump.sql**
 
-> * Export to a file called dump.sql.gz
+Export from a secondary database
+   **lando db-export --host db2**
 
-> > **lando db-export dump.sql**
+Dump the result to stdout
+   **lando db-export --stdout**
 
-> * Export from a secondary database
-
-> > **lando db-export --host db2**
-
-> * Dump the result to stdout
-
-> > **lando db-export --stdout**
-
-> * Dump to an absolute path
-> NOTE: this is an absolute path in the target container, not on you host
-
-> > **lando db-export /db/dump.zip**
+Dump to an absolute path
+NOTE: this is an absolute path in the target container, not on you host
+   **lando db-export /db/dump.zip**
